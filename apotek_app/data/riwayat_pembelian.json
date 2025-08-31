@@ -1,0 +1,237 @@
+[
+    {
+        "kode": "AG01",
+        "nama": "Amoxilyn",
+        "jumlah": "2 strip",
+        "total": 8000,
+        "kasir": "kasir1",
+        "waktu": "2025-07-06 09:45:00",
+        "tanggal": "2025-07-06"
+    },
+    {
+        "kode": "IG01",
+        "nama": "Ibuprofen",
+        "jumlah": "3 strip",
+        "total": 7500,
+        "kasir": "kasir2",
+        "waktu": "2025-07-07 10:15:00",
+        "tanggal": "2025-07-07"
+    },
+    {
+        "kode": "NG02",
+        "nama": "Neurobion Forte",
+        "jumlah": "1 strip",
+        "total": 30000,
+        "kasir": "kasir1",
+        "waktu": "2025-07-08 11:30:00",
+        "tanggal": "2025-07-08"
+    },
+    {
+        "kode": "SG01",
+        "nama": "Stick Gula",
+        "jumlah": "1 unit",
+        "total": 97000,
+        "kasir": "kasir3",
+        "waktu": "2025-07-09 14:20:00",
+        "tanggal": "2025-07-09"
+    },
+    {
+        "kode": "AG01",
+        "nama": "Amoxilyn",
+        "jumlah": "1 box",
+        "total": 35000,
+        "kasir": "kasir1",
+        "waktu": "2025-07-10 15:00:00",
+        "tanggal": "2025-07-10"
+    },
+    {
+        "id_transaksi": "184d4363-aee8-4bb5-86be-95e113bc75db",
+        "kode": "BD01",
+        "nama": "Bodrex",
+        "jumlah": "1 strip",
+        "total": 5000,
+        "kasir": "kasir",
+        "waktu": "2025-07-11 20:55:18",
+        "tanggal": "2025-07-11"
+    },
+    {
+        "id_transaksi": "b1e55d48-b9f7-434a-abd7-dc11020a1249",
+        "kode": "NG02",
+        "nama": "Neurobion Forte",
+        "jumlah": "5 strip",
+        "total": 150000,
+        "kasir": "kasir",
+        "waktu": "2025-07-11 21:26:04",
+        "tanggal": "2025-07-11"
+    },
+    {
+        "id_transaksi": "6577c1f4-f628-4b82-ae53-667ba2228f01",
+        "kode": "NG02",
+        "nama": "Neurobion Forte",
+        "jumlah": "1 strip",
+        "total": 30000,
+        "kasir": "kasir",
+        "waktu": "2025-07-11 21:28:01",
+        "tanggal": "2025-07-11"
+    },
+    {
+        "id_transaksi": "31e8d4ad-aa42-4d39-b5d2-191e8c323ba3",
+        "kode": "AM02",
+        "nama": "Amoxicillin 500mg",
+        "jumlah": "1 strip",
+        "total": 18000,
+        "kasir": "kasir",
+        "waktu": "2025-07-11 22:19:45",
+        "tanggal": "2025-07-11"
+    },
+    {
+        "id_transaksi": "b52914aa-2371-4c73-aff5-78834242e1f5",
+        "kode": "SG01",
+        "nama": "Stick Gula",
+        "jumlah": "1 unit",
+        "total": 97000,
+        "kasir": "kasir",
+        "waktu": "2025-07-11 22:23:40",
+        "tanggal": "2025-07-11"
+    },
+    {
+        "id_transaksi": "d705478a-691d-4cba-a694-0f25b624c1cf",
+        "kode": "CT01",
+        "nama": "Cetirizine",
+        "jumlah": "1 strip",
+        "total": 10000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 02:38:24",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "d705478a-691d-4cba-a694-0f25b624c1cf",
+        "kode": "KL88",
+        "nama": "Kalpanax K",
+        "jumlah": "2 tube",
+        "total": 36000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 02:38:24",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "7dab01fa-44cf-4bb7-9e6d-29b04c3ba9ab",
+        "kode": "VL01",
+        "nama": "Vitamin C 1000mg",
+        "jumlah": "1 strip",
+        "total": 25000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 03:13:13",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "7dab01fa-44cf-4bb7-9e6d-29b04c3ba9ab",
+        "kode": "SG01",
+        "nama": "Stick Gula",
+        "jumlah": "1 unit",
+        "total": 97000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 03:13:13",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "7dab01fa-44cf-4bb7-9e6d-29b04c3ba9ab",
+        "kode": "KL88",
+        "nama": "Kalpanax K",
+        "jumlah": "3 tube",
+        "total": 54000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 03:13:13",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "7dab01fa-44cf-4bb7-9e6d-29b04c3ba9ab",
+        "kode": "OB02",
+        "nama": "OBH Combi",
+        "jumlah": "1 botol",
+        "total": 25000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 03:13:13",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "7dab01fa-44cf-4bb7-9e6d-29b04c3ba9ab",
+        "kode": "TL02",
+        "nama": "Tolak Angin",
+        "jumlah": "1 pcs",
+        "total": 5000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 03:13:13",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "7dab01fa-44cf-4bb7-9e6d-29b04c3ba9ab",
+        "kode": "CT01",
+        "nama": "Cetirizine",
+        "jumlah": "1 box",
+        "total": 40000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 03:13:13",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "1593e700-88e8-4869-92a2-e9bc57461225",
+        "kode": "AM02",
+        "nama": "Amoxicillin 500mg",
+        "jumlah": "3 strip",
+        "total": 54000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 03:25:57",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "1593e700-88e8-4869-92a2-e9bc57461225",
+        "kode": "KL88",
+        "nama": "Kalpanax K",
+        "jumlah": "3 tube",
+        "total": 54000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 03:25:57",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "1593e700-88e8-4869-92a2-e9bc57461225",
+        "kode": "OB04",
+        "nama": "Obat Batuk Herbal",
+        "jumlah": "1 botol",
+        "total": 25000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 03:25:57",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "16538027-a562-4570-8bd2-5bd0e724bccb",
+        "kode": "AM02",
+        "nama": "Amoxicillin 500mg",
+        "jumlah": "1 strip",
+        "total": 18000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 16:09:38",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "16538027-a562-4570-8bd2-5bd0e724bccb",
+        "kode": "IB01",
+        "nama": "Ibuprofen 400mg",
+        "jumlah": "2 strip",
+        "total": 40000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 16:09:38",
+        "tanggal": "2025-07-12"
+    },
+    {
+        "id_transaksi": "16538027-a562-4570-8bd2-5bd0e724bccb",
+        "kode": "OB02",
+        "nama": "OBH Combi",
+        "jumlah": "2 botol",
+        "total": 50000,
+        "kasir": "kasir",
+        "waktu": "2025-07-12 16:09:38",
+        "tanggal": "2025-07-12"
+    }
+]

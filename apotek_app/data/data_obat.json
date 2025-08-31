@@ -1,0 +1,343 @@
+[
+    {
+        "kode": "NG02",
+        "nama": "Neurobion Forte",
+        "harga_strip": 30000,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 120000,
+        "stok": {
+            "strip": 494,
+            "botol": 0,
+            "pcs": 0,
+            "tube": 0,
+            "unit": 0,
+            "box": 50
+        },
+        "expired": "2031-01-05",
+        "lokasi": "E2-N1",
+        "strip_per_box": 10,
+        "pt": "Kalbe",
+        "sales": "La Siwe"
+    },
+    {
+        "kode": "SG01",
+        "nama": "Stick Gula",
+        "harga_strip": 0,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 97000,
+        "harga_box": 97000,
+        "stok": {
+            "strip": 0,
+            "botol": 0,
+            "pcs": 0,
+            "tube": 0,
+            "unit": 30,
+            "box": 30
+        },
+        "expired": "2027-07-16",
+        "lokasi": "E3-S1",
+        "strip_per_box": 1,
+        "pt": "Kimia Farma",
+        "sales": "Dae"
+    },
+    {
+        "kode": "PM01",
+        "nama": "Paracetamol",
+        "harga_strip": 15000,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 60000,
+        "stok": {
+            "strip": 300,
+            "botol": 0,
+            "pcs": 0,
+            "tube": 0,
+            "unit": 0,
+            "box": 30
+        },
+        "expired": "2026-06-04",
+        "lokasi": "A1-A1",
+        "strip_per_box": 10,
+        "pt": "Phapros",
+        "sales": "Lina"
+    },
+    {
+        "kode": "AM02",
+        "nama": "Amoxicillin 500mg",
+        "harga_strip": 18000,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 72000,
+        "stok": {
+            "strip": 393,
+            "box": 40
+        },
+        "expired": "2026-12-15",
+        "lokasi": "B2-B3",
+        "strip_per_box": 10,
+        "pt": "Dexa Medica",
+        "sales": "Budi"
+    },
+    {
+        "kode": "CT01",
+        "nama": "Cetirizine",
+        "harga_strip": 10000,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 40000,
+        "stok": {
+            "strip": 249,
+            "box": 24
+        },
+        "expired": "2025-08-20",
+        "lokasi": "C1-N1",
+        "strip_per_box": 10,
+        "pt": "Sanbe",
+        "sales": "Sinta"
+    },
+    {
+        "kode": "IB01",
+        "nama": "Ibuprofen 400mg",
+        "harga_strip": 20000,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 80000,
+        "stok": {
+            "strip": 148,
+            "botol": 0,
+            "pcs": 0,
+            "tube": 0,
+            "unit": 0,
+            "box": 15
+        },
+        "expired": "2027-12-17",
+        "lokasi": "D1-W1",
+        "strip_per_box": 10,
+        "pt": "Kimia Farma",
+        "sales": "Dian"
+    },
+    {
+        "kode": "VL01",
+        "nama": "Vitamin C 1000mg",
+        "harga_strip": 25000,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 100000,
+        "stok": {
+            "strip": 599,
+            "box": 60
+        },
+        "expired": "2028-03-10",
+        "lokasi": "V1-C2",
+        "strip_per_box": 10,
+        "pt": "Guardian",
+        "sales": "Reza"
+    },
+    {
+        "kode": "OB04",
+        "nama": "Obat Batuk Herbal",
+        "harga_strip": 0,
+        "harga_botol": 25000,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 0,
+        "stok": {
+            "botol": 119
+        },
+        "expired": "2026-05-15",
+        "lokasi": "E5-H1",
+        "strip_per_box": 0,
+        "pt": "Sido Muncul",
+        "sales": "Nina"
+    },
+    {
+        "kode": "TL02",
+        "nama": "Tolak Angin",
+        "harga_strip": 0,
+        "harga_botol": 0,
+        "harga_pcs": 5000,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 0,
+        "stok": {
+            "pcs": 999
+        },
+        "expired": "2025-09-30",
+        "lokasi": "G2-P3",
+        "strip_per_box": 0,
+        "pt": "Sido Muncul",
+        "sales": "Andi"
+    },
+    {
+        "kode": "KL88",
+        "nama": "Kalpanax K",
+        "harga_strip": 0,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 18000,
+        "harga_unit": 0,
+        "harga_box": 0,
+        "stok": {
+            "tube": 72
+        },
+        "expired": "2026-02-28",
+        "lokasi": "F4-F7",
+        "strip_per_box": 0,
+        "pt": "Kalbe",
+        "sales": "Putri"
+    },
+    {
+        "kode": "BD01",
+        "nama": "Bodrex",
+        "harga_strip": 5000,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 40000,
+        "strip_per_box": 10,
+        "expired": "2026-12-01",
+        "lokasi": "A1-R1",
+        "pt": "Tempo Scan",
+        "sales": "Budi",
+        "stok": {
+            "strip": 99,
+            "botol": 0,
+            "pcs": 0,
+            "tube": 0,
+            "unit": 0,
+            "box": 10
+        }
+    },
+    {
+        "kode": "OB02",
+        "nama": "OBH Combi",
+        "harga_strip": 0,
+        "harga_botol": 25000,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 0,
+        "strip_per_box": 0,
+        "expired": "2025-11-10",
+        "lokasi": "B2-T2",
+        "pt": "Combiphar",
+        "sales": "Rina",
+        "stok": {
+            "strip": 0,
+            "botol": 47,
+            "pcs": 0,
+            "tube": 0,
+            "unit": 0,
+            "box": 0
+        }
+    },
+    {
+        "kode": "VD03",
+        "nama": "Vitacimin Orange",
+        "harga_strip": 2500,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 30000,
+        "strip_per_box": 12,
+        "expired": "2027-05-15",
+        "lokasi": "C3-V3",
+        "pt": "Enesis",
+        "sales": "Dewa",
+        "stok": {
+            "strip": 120,
+            "botol": 0,
+            "pcs": 0,
+            "tube": 0,
+            "unit": 0,
+            "box": 10
+        }
+    },
+    {
+        "kode": "AM01",
+        "nama": "Amoxicillin 500mg",
+        "harga_strip": 4000,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 35000,
+        "strip_per_box": 10,
+        "expired": "2026-10-31",
+        "lokasi": "D1-A1",
+        "pt": "Kalbe",
+        "sales": "Santi",
+        "stok": {
+            "strip": 200,
+            "botol": 0,
+            "pcs": 0,
+            "tube": 0,
+            "unit": 0,
+            "box": 15
+        }
+    },
+    {
+        "kode": "IT02",
+        "nama": "Intunal Tablet",
+        "harga_strip": 5500,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 0,
+        "harga_unit": 0,
+        "harga_box": 45000,
+        "stok": {
+            "strip": 100,
+            "botol": 0,
+            "pcs": 0,
+            "tube": 0,
+            "unit": 0,
+            "box": 5
+        },
+        "expired": "2026-09-09",
+        "lokasi": "E2-S2",
+        "strip_per_box": 10,
+        "pt": "Pharos",
+        "sales": "Anton"
+    },
+    {
+        "kode": "FG04",
+        "nama": "Fresh Care",
+        "harga_strip": 0,
+        "harga_botol": 0,
+        "harga_pcs": 0,
+        "harga_tube": 18000,
+        "harga_unit": 0,
+        "harga_box": 18000,
+        "stok": {
+            "strip": 0,
+            "botol": 0,
+            "pcs": 0,
+            "tube": 10,
+            "unit": 0,
+            "box": 10
+        },
+        "expired": "2025-07-11",
+        "lokasi": "F1-F2",
+        "strip_per_box": 1,
+        "pt": "Kalbe",
+        "sales": "Asep"
+    }
+]

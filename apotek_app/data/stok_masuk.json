@@ -1,0 +1,184 @@
+[
+  {
+    "tanggal": "2025-07-11",
+    "kode": "BD01",
+    "nama": "Bodrex",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-06",
+    "kode": "NG02",
+    "nama": "Neurobion Forte",
+    "qty": 50,
+    "tipe": "masuk"
+  },
+  {
+    "tanggal": "2025-07-07",
+    "kode": "SG01",
+    "nama": "Stick Gula",
+    "qty": 10,
+    "tipe": "masuk"
+  },
+  {
+    "tanggal": "2025-07-08",
+    "kode": "AG01",
+    "nama": "Amoxilyn",
+    "qty": 30,
+    "tipe": "masuk"
+  },
+  {
+    "tanggal": "2025-07-09",
+    "kode": "IG01",
+    "nama": "Ibuprofen",
+    "qty": 40,
+    "tipe": "masuk"
+  },
+  {
+    "tanggal": "2025-07-11",
+    "kode": "SG01",
+    "nama": "Stick Gula",
+    "qty": 11,
+    "tipe": "masuk"
+  },
+  {
+    "tanggal": "2025-07-11",
+    "kode": "FG04",
+    "nama": "Fresh Care",
+    "qty": 10,
+    "tipe": "masuk"
+  },
+  {
+    "tanggal": "2025-07-11",
+    "kode": "NG02",
+    "nama": "Neurobion Forte",
+    "qty": 5,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-11",
+    "kode": "NG02",
+    "nama": "Neurobion Forte",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-11",
+    "kode": "AM02",
+    "nama": "Amoxicillin 500mg",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-11",
+    "kode": "SG01",
+    "nama": "Stick Gula",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "CT01",
+    "nama": "Cetirizine",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "KL88",
+    "nama": "Kalpanax K",
+    "qty": 2,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "VL01",
+    "nama": "Vitamin C 1000mg",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "SG01",
+    "nama": "Stick Gula",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "KL88",
+    "nama": "Kalpanax K",
+    "qty": 3,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "OB02",
+    "nama": "OBH Combi",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "TL02",
+    "nama": "Tolak Angin",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "CT01",
+    "nama": "Cetirizine",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "AM02",
+    "nama": "Amoxicillin 500mg",
+    "qty": 3,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "KL88",
+    "nama": "Kalpanax K",
+    "qty": 3,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "OB04",
+    "nama": "Obat Batuk Herbal",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "AM02",
+    "nama": "Amoxicillin 500mg",
+    "qty": 2,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "AM02",
+    "nama": "Amoxicillin 500mg",
+    "qty": 1,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "IB01",
+    "nama": "Ibuprofen 400mg",
+    "qty": 2,
+    "tipe": "keluar"
+  },
+  {
+    "tanggal": "2025-07-12",
+    "kode": "OB02",
+    "nama": "OBH Combi",
+    "qty": 2,
+    "tipe": "keluar"
+  }
+]

@@ -1,0 +1,108 @@
+[
+    {
+        "kode": "AG01",
+        "nama": "Amoxilyn",
+        "harga_strip": 4000,
+        "harga_box": 35000,
+        "stok": {
+            "strip": 97,
+            "botol": 0,
+            "box": 5
+        },
+        "expired": "2029-02-20",
+        "lokasi": "E1-G2"
+    },
+    {
+        "kode": "IG01",
+        "nama": "Ibuprofen",
+        "harga_strip": 2500,
+        "harga_box": 35000,
+        "stok": {
+            "strip": 200,
+            "botol": 0,
+            "box": 20
+        },
+        "expired": "2029-09-19",
+        "lokasi": "E1-G2"
+    },
+    {
+        "kode": "PG02",
+        "nama": "Paracetamol",
+        "harga_strip": 5000,
+        "harga_box": 52000,
+        "stok": {
+            "strip": 150,
+            "botol": 0,
+            "box": 15
+        },
+        "expired": "2030-03-02",
+        "lokasi": "E1-G3"
+    },
+    {
+        "kode": "FG02",
+        "nama": "Flucadex",
+        "harga_strip": 14000,
+        "harga_box": 55000,
+        "stok": {
+            "strip": 100,
+            "botol": 0,
+            "box": 20
+        },
+        "expired": "2029-09-22",
+        "lokasi": "E2-G3"
+    },
+    {
+        "kode": "BG01",
+        "nama": "BodrexExtra",
+        "harga_strip": 11000,
+        "harga_box": 69000,
+        "stok": {
+            "strip": 400,
+            "botol": 0,
+            "box": 40
+        },
+        "expired": "2030-01-05",
+        "lokasi": "E1-G2"
+    },
+    {
+        "kode": "AP02",
+        "nama": "Alpara",
+        "harga_strip": 16000,
+        "harga_botol": 0,
+        "harga_box": 57000,
+        "stok": {
+            "strip": 300,
+            "botol": 0,
+            "box": 60
+        },
+        "expired": "2030-04-09",
+        "lokasi": "E1-G3"
+    },
+    {
+        "kode": "PG02",
+        "nama": "Promag",
+        "harga_strip": 6000,
+        "harga_box": 320000,
+        "stok": {
+            "strip": 200,
+            "botol": 0,
+            "box": 10
+        },
+        "expired": "2028-09-22",
+        "lokasi": "E1-G2"
+    },
+    {
+        "kode": "BG03",
+        "nama": "Betadine 20 mili",
+        "harga_strip": 0,
+        "harga_botol": 9000,
+        "harga_box": 79000,
+        "stok": {
+            "strip": 0,
+            "botol": 200,
+            "box": 25
+        },
+        "expired": "2029-08-03",
+        "lokasi": "E1-C1"
+    }
+]
